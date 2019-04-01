@@ -1,0 +1,13 @@
+= BIOS update =
+
+'''Warning''': Updating the bios is a risky operation. Do it only if you're sure about what you're doing!
+
+'''Note''': for the best compatibility, UEFI BIOS upgrades should generally be performed along with OS upgrades.'
+
+So, be sure to install an OS on the board and to update it before doing the BIOS flashing procedure below.
+
+== Material Needed ==
+* PC/ Mac to create the flash image
+* Empty USB drive 
+
+== Step by step ==

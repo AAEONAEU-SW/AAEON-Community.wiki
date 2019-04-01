@@ -1,0 +1,10 @@
+== Platforms Index ==
+
+
+[[APL1 Specifications | PICO-APL1]]
+
+[[APL3 Specifications | PICO-APL3 ]]
+
+[[KBU4 Specifications | PICO-KBU4 ]]
+
+[[APL4 Specifications | PICO-APL4 ]]

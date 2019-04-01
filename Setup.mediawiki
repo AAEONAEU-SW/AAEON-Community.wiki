@@ -1,0 +1,11 @@
+= Basic requirements for all platforms =
+
+* DC power supply rated 12V/5A.
+* USB stick flashed with a supported operating system image.
+* HDMI cable for monitor.
+* USB keyboard and mouse.
+
+
+= Software setup =
+
+In [[Software | software]] section you will find all the instructions to get your Ubuntu or Yocto system installed in your board.

@@ -1,27 +1,4 @@
 <div id="toc" class="toc">
-<div class="toctitle">
-<h2>Contents</h2>
-<span class="toctoggle">&nbsp;[<a class="togglelink" tabindex="0" role="button">hide</a>]&nbsp;</span></div>
-<ul>
-<li class="toclevel-1 tocsection-1"><a href="https://wiki.aaeon-community.com/index.php?title=APL1_Ubuntu_user_documentation#How_to_install_your_operating_system"><span class="tocnumber">1</span><span class="toctext">How to install your operating system</span></a>
-<ul>
-<li class="toclevel-2 tocsection-2"><a href="https://wiki.aaeon-community.com/index.php?title=APL1_Ubuntu_user_documentation#Install_Ubuntu"><span class="tocnumber">1.1</span><span class="toctext">Install Ubuntu</span></a></li>
-<li class="toclevel-2 tocsection-3"><a href="https://wiki.aaeon-community.com/index.php?title=APL1_Ubuntu_user_documentation#Install_AAEONC_kernel_from_PPA"><span class="tocnumber">1.2</span><span class="toctext">Install AAEONC kernel from PPA</span></a></li>
-<li class="toclevel-2 tocsection-4"><a href="https://wiki.aaeon-community.com/index.php?title=APL1_Ubuntu_user_documentation#Intel_graphics_stack"><span class="tocnumber">1.3</span><span class="toctext">Intel graphics stack</span></a></li>
-<li class="toclevel-2 tocsection-5"><a href="https://wiki.aaeon-community.com/index.php?title=APL1_Ubuntu_user_documentation#Brightness_Controller_for_Ubuntu"><span class="tocnumber">1.4</span><span class="toctext">Brightness Controller for Ubuntu</span></a></li>
-</ul>
-</li>
-<li class="toclevel-1 tocsection-6"><a href="https://wiki.aaeon-community.com/index.php?title=APL1_Ubuntu_user_documentation#How_to_test_the_single_interfaces"><span class="tocnumber">2</span><span class="toctext">How to test the single interfaces</span></a>
-<ul>
-<li class="toclevel-2 tocsection-7"><a href="https://wiki.aaeon-community.com/index.php?title=APL1_Ubuntu_user_documentation#GPIO"><span class="tocnumber">2.1</span><span class="toctext">GPIO</span></a></li>
-<li class="toclevel-2 tocsection-8"><a href="https://wiki.aaeon-community.com/index.php?title=APL1_Ubuntu_user_documentation#Hardware_monitoring_sensors"><span class="tocnumber">2.2</span><span class="toctext">Hardware monitoring sensors</span></a></li>
-<li class="toclevel-2 tocsection-9"><a href="https://wiki.aaeon-community.com/index.php?title=APL1_Ubuntu_user_documentation#I2C"><span class="tocnumber">2.3</span><span class="toctext">I2C</span></a></li>
-<li class="toclevel-2 tocsection-10"><a href="https://wiki.aaeon-community.com/index.php?title=APL1_Ubuntu_user_documentation#Watchdog"><span class="tocnumber">2.4</span><span class="toctext">Watchdog</span></a></li>
-<li class="toclevel-2 tocsection-11"><a href="https://wiki.aaeon-community.com/index.php?title=APL1_Ubuntu_user_documentation#TPM"><span class="tocnumber">2.5</span><span class="toctext">TPM</span></a></li>
-</ul>
-</li>
-</ul>
-</div>
 <h1><span id="How_to_install_your_operating_system" class="mw-headline">How to install your operating system</span></h1>
 <h2><span id="Install_Ubuntu" class="mw-headline">Install Ubuntu</span></h2>
 <p>Download the Ubuntu 16.04 ISO from the Ubuntu download page:</p>

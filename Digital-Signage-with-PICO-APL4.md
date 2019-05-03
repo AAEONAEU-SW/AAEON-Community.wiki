@@ -34,7 +34,7 @@
 <p><a class="image" href="https://wiki.aaeon-community.com/index.php?title=File:DigitalSignage1.jpg"><img src="https://wiki.aaeon-community.com/images/thumb/2/22/DigitalSignage1.jpg/350px-DigitalSignage1.jpg" srcset="/images/thumb/2/22/DigitalSignage1.jpg/525px-DigitalSignage1.jpg 1.5x, /images/thumb/2/22/DigitalSignage1.jpg/700px-DigitalSignage1.jpg 2x" alt="DigitalSignage1.jpg" width="350" height="350" /></a></p>
 <h2><span id="How_to_install_Ubuntu_16.04_on_the_PICO-APL4_board" class="mw-headline">How to install Ubuntu 16.04 on the PICO-APL4 board</span></h2>
 <p>For this demo, we recommend installing Ubuntu 16.04.3 on your APL4 board. You will find all the necessary instructions about the OS installation here:</p>
-<p><a class="external free" href="https://wiki.aaeon-community.com/index.php?title=APL4_Ubuntu_user_documentation#How_to_install_your_operating_system" rel="nofollow">https://wiki.aaeon-community.com/index.php?title=APL4_Ubuntu_user_documentation#How_to_install_your_operating_system</a></p>
+<p><a class="external free" href="https://github.com/AAEONAEU-SW/AAEON-Community/wiki/APL4-Ubuntu-user-documentation" rel="nofollow">https://github.com/AAEONAEU-SW/AAEON-Community/wiki/APL4-Ubuntu-user-documentation</a></p>
 <p>Now that you have your basic system set up, let&rsquo;s move on to creating the content!</p>
 <p>&nbsp;</p>
 <h2><span id="How_to_create_a_simple_presentation_using_Rise_Vision" class="mw-headline">How to create a simple presentation using Rise Vision</span></h2>

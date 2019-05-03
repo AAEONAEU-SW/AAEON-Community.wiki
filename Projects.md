@@ -12,4 +12,3 @@
 
 
 === Projects ===
-[[<td><a class="external text" href="https://github.com/AAEONAEU-SW/AAEON-Community/wiki/APL4-Specifications" rel="nofollow">AAEON Pico-APL4</a></td> | Visual Odometry on a Quadcopter using the AAEON PICO-APL3]]

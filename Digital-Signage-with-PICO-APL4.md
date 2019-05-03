@@ -8,7 +8,7 @@
 </tr>
 <tr>
 <td>Hardware Platform</td>
-<td><a class="external text" href="https://wiki.aaeon-community.com/index.php?title=APL4_Specifications" rel="nofollow">AAEON Pico-APL4</a></td>
+<td><a class="external text" href="https://github.com/AAEONAEU-SW/AAEON-Community/wiki/APL4-Specifications" rel="nofollow">AAEON Pico-APL4</a></td>
 </tr>
 <tr>
 <td>Display</td>
@@ -16,7 +16,7 @@
 </tr>
 <tr>
 <td>Operating System</td>
-<td><a class="external text" href="https://wiki.aaeon-community.com/index.php?title=APL4_Ubuntu_user_documentation" rel="nofollow">Ubuntu 16.04.3</a></td>
+<td><a class="external text" href="https://github.com/AAEONAEU-SW/AAEON-Community/wiki/APL4-Ubuntu-user-documentation" rel="nofollow">Ubuntu 16.04.3</a></td>
 </tr>
 <tr>
 <td>Connection</td>

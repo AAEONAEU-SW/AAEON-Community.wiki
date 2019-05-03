@@ -1,1 +1,5 @@
 * [Home](https://github.com/AAEONAEU-SW/AAEON-Community/wiki)
+* [Setup](https://github.com/AAEONAEU-SW/AAEON-Community/wiki/Setup)
+* [Hardware](https://github.com/AAEONAEU-SW/AAEON-Community/wiki/Hardware)
+* [Software](https://github.com/AAEONAEU-SW/AAEON-Community/wiki/Software)
+* [Projects](https://github.com/AAEONAEU-SW/AAEON-Community/wiki/Projects)

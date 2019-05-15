@@ -8,3 +8,5 @@
 [[KBU4 Specifications | PICO-KBU4 ]]
 
 [[APL4 Specifications | PICO-APL4 ]]
+
+[[AIOT-ILRA01 specifications | AIOT-ILRA01 (Entry level LoRaWAN gateway) ]]

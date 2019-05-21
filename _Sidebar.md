@@ -3,4 +3,5 @@
 * [Hardware](https://github.com/AAEONAEU-SW/AAEON-Community/wiki/Hardware)
 * [Software](https://github.com/AAEONAEU-SW/AAEON-Community/wiki/Software)
   * [Operating Systems](https://github.com/AAEONAEU-SW/AAEON-Community/wiki/Operating-Systems)
+  * [IoT Frameworks](https://github.com/AAEONAEU-SW/AAEON-Community/wiki/IoT-Frameworks)
 * [Projects](https://github.com/AAEONAEU-SW/AAEON-Community/wiki/Projects)

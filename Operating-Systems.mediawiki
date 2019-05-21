@@ -4,6 +4,7 @@
 *[[APL3 Ubuntu user documentation | PICO-APL3 User documentation]]
 *[[KBU4 Ubuntu user documentation | PICO-KBU4 User documentation]]
 *[[APL4 Ubuntu user documentation | PICO-APL4 User documentation]]
+*[[AIOT ILRA01 Ubuntu user documentation | AIOT-ILRA01 User documentation]]
 
 === Yocto ===
 

@@ -121,3 +121,5 @@
 </tr>
 </tbody>
 </table>
+
+More info [here](https://www.aaeon.com/en/p/intel-lora-gateway-system-server)

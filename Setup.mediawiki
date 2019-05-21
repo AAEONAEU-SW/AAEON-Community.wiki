@@ -1,6 +1,7 @@
 = Basic requirements for all platforms =
 
-* DC power supply rated 12V/5A.
+* DC power supply rated 12V/5A for PICO boards
+* DC power supply rated 5V/6A for IoT gateways
 * USB stick flashed with a supported operating system image.
 * HDMI cable for monitor.
 * USB keyboard and mouse.

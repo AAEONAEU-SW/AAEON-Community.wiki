@@ -2,5 +2,5 @@
 * [Setup](https://github.com/AAEONAEU-SW/AAEON-Community/wiki/Setup)
 * [Hardware](https://github.com/AAEONAEU-SW/AAEON-Community/wiki/Hardware)
 * [Software](https://github.com/AAEONAEU-SW/AAEON-Community/wiki/Software)
-** [Operating Systems](https://github.com/AAEONAEU-SW/AAEON-Community/wiki/Operating-Systems)
+  * [Operating Systems](https://github.com/AAEONAEU-SW/AAEON-Community/wiki/Operating-Systems)
 * [Projects](https://github.com/AAEONAEU-SW/AAEON-Community/wiki/Projects)
